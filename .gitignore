@@ -1,0 +1,10 @@
+/.build/
+/dist/
+/private/
+*.exe
+*.pdb
+*.user
+*.db
+*.log
+Thumbs.db
+.DS_Store

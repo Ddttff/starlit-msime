@@ -1,0 +1,148 @@
+schema_version = 2
+id = "jiqi-night-starlit-v2"
+name = "极其猫条·星眠 · 暗夜紫 · 星河长卷 · 眨眨眼"
+version = "1.1.0"
+preview = "assets/midnight.png"
+author = "PC 原版 · ImageGen 重绘"
+description = "轻动猫耳、眨眼、发间星光和摆尾。推荐横排。"
+base = "canvas"
+
+[supports]
+layouts = ["horizontal", "vertical"]
+themes = ["dark", "light"]
+
+[candidate_window]
+min_width_dip = 274
+shadow = "none"
+page_arrows = false
+expand_panel = false
+item_gap = 4
+item_padding_right = 5
+number_gap = 3
+number_inset = 5
+item_extra_height = 3
+# 高亮/悬停圆角（本皮肤把选中底色设为透明，仅作兜底）。
+item_corner_radius_dip = 8
+# 预编辑行与候选之间的距离：让拼音落在面板上半区、候选落在下半区。
+line_gap_dip = 4
+# 原版字体（skin.ini 的 font_ch = 微软雅黑）。
+font_family = "微软雅黑"
+
+[candidate_window.border_image]
+source = "assets/midnight.png"
+slice_dip = [108, 52]
+width_dip = [48, 23]
+fill = true
+
+[candidate_window.content_insets_dip]
+top = 44
+right = 15
+bottom = 45
+left = 12
+
+[candidate_window.outer_insets_dip]
+top = 20
+right = 39
+bottom = 20
+left = 104
+
+[[candidate_window.decorations]]
+image = "assets/head.png"
+anchor = "left"
+width_dip = 120
+height_dip = 144
+offset_x_dip = -102
+offset_y_dip = 0
+z_index = -1
+
+[[candidate_window.decorations]]
+image = "assets/hair.png"
+anchor = "left"
+width_dip = 248
+height_dip = 144
+offset_x_dip = 18
+offset_y_dip = 0
+z_index = -1
+
+[[candidate_window.decorations]]
+image = "assets/tail.png"
+anchor = "right"
+width_dip = 54
+height_dip = 144
+offset_x_dip = 39
+offset_y_dip = 0
+z_index = -1
+
+[candidate.dark]
+surface = "#201D38"
+border = "#8875C6"
+accent = "#FFDA93"
+selected = "transparent"
+hover = "rgba(180, 151, 255, 0.16)"
+text = "#EEE9FF"
+number = "#ACA1DA"
+candidate_text = "#EEE9FF"
+preedit_text = "#C4B9FF"
+preedit_caret = "#FFDA93"
+selected_text = "#FFDA93"
+selected_number = "#FFDA93"
+selected_bar = "#FFDA93"
+show_selected_bar = false
+translation = "#B2ACD6"
+selected_translation = "#FFDA93"
+preedit_background = "transparent"
+preedit_divider = "#49406A"
+
+[candidate.dark.menu]
+background = "#201D38"
+border = "#8875C6"
+text = "#EEE9FF"
+hover = "#3C335F"
+
+[candidate.light]
+surface = "#201D38"
+border = "#8875C6"
+accent = "#FFDA93"
+selected = "transparent"
+hover = "rgba(180, 151, 255, 0.16)"
+text = "#EEE9FF"
+number = "#ACA1DA"
+candidate_text = "#EEE9FF"
+preedit_text = "#C4B9FF"
+preedit_caret = "#FFDA93"
+selected_text = "#FFDA93"
+selected_number = "#FFDA93"
+selected_bar = "#FFDA93"
+show_selected_bar = false
+translation = "#B2ACD6"
+selected_translation = "#FFDA93"
+preedit_background = "transparent"
+preedit_divider = "#49406A"
+
+[candidate.light.menu]
+background = "#201D38"
+border = "#8875C6"
+text = "#EEE9FF"
+hover = "#3C335F"
+
+[toolbar]
+corner_radius_dip = 12
+[toolbar.dark]
+icon = "#EEE9FF"
+hover = "rgba(180, 151, 255, 0.10)"
+handle = "#FFDA93"
+divider = "rgba(180, 151, 255, 0.20)"
+border = "#8875C6"
+background = "#201D38"
+
+[toolbar.light]
+icon = "#EEE9FF"
+hover = "rgba(180, 151, 255, 0.10)"
+handle = "#FFDA93"
+divider = "rgba(180, 151, 255, 0.20)"
+border = "#8875C6"
+background = "#201D38"
+
+[license]
+source = "https://github.com/yyyyolo7a79-sketch/jiqi-cat-sogou · 极其猫条·星眠轻摇 1.2"
+assets = "原角色与原皮肤素材权利归原作者，未核实再分发授权。"
